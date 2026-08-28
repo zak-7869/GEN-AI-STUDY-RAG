@@ -7,6 +7,14 @@ An interactive Retrieval-Augmented Generation (RAG) study assistant built with S
 ---
 ### live demo link
  [https://www.loom.com/share/bfe02746a8114bccb816297f19d2a2db]
+
+
+
+https://github.com/user-attachments/assets/dffb885f-9ffe-4311-9da7-82f90810e1be
+
+
+
+ 
 ---
 
 ## 🌟 Features
